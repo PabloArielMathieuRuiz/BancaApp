@@ -61,7 +61,9 @@ public class Retencion {
 
     public void liberarRetencion() { }
 
-    public String consultarEstado() { }
+    public String consultarEstado() { 
+    	return "";
+    }
 
 
 }

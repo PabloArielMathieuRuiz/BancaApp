@@ -93,7 +93,9 @@ public abstract class Usuario {
 		this.rol = rol;
 	}
 
-	public boolean iniciarSesion(String email, String contraseña) { }
+	public boolean iniciarSesion(String email, String contraseña) {
+		return false;
+	}
 
     public void cerrarSesion() { }
 

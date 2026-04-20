@@ -1,5 +1,6 @@
 package modelo;
 
+
 public class Cuenta {
 
     private int idCuenta;
@@ -33,7 +34,7 @@ public class Cuenta {
 	public String getEstado() {
 		return estado;
 	}
-
+ 
 	public void setEstado(String estado) {
 		this.estado = estado;
 	}
@@ -52,7 +53,10 @@ public class Cuenta {
 
     public void retirarDinero(double cantidad) { }
 
-    public double consultarSaldo() { }
+    public double consultarSaldo() { 
+    	
+    	return 0.0;
+    }
 
-    public java.util.List<Transaccion> obtenerHistorial() { }
+   
 }

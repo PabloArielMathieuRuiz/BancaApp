@@ -8,7 +8,12 @@ public class BackupRegistro {
     private boolean exitoso;
 
     public void generarBackup() {}
+    
+    
     public void restaurar() {}
+    
+    
+    
 	public int getIdBackup() {
 		return idBackup;
 	}

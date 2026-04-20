@@ -52,5 +52,7 @@ public class Tarjeta {
 
     public void desbloquearTarjeta() { }
 
-    public boolean verificarEstado() { }
+    public boolean verificarEstado() { 
+    	return false;
+    }
 }

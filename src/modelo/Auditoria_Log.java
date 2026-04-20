@@ -48,7 +48,4 @@ public class Auditoria_Log {
 		this.usuario = usuario;
 	}
 
-	public void registrarEvento() { }
-
-    public void mostrarLog() { }
 }
