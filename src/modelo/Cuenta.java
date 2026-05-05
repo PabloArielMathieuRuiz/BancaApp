@@ -1,12 +1,32 @@
 package modelo;
 
+import java.time.LocalDate;
 
 public class Cuenta {
 
     private int idCuenta;
     private double saldo;
-    private String fechaCreacion;
+    private LocalDate fechaCreacion;
     private String estado;
+	private int idUsuario;
+    
+    
+	public Cuenta() {
+		
+	}
+    public Cuenta(int idCuenta, double saldo, LocalDate fechaCreacion, String estado, int idUsuario) {
+    	
+    	this.idCuenta = idCuenta;
+    	this.saldo = saldo;
+    	this.fechaCreacion = fechaCreacion;
+    	this.estado = estado;
+    	this.idUsuario = idUsuario;
+    	
+    	
+    	
+    }
+    
+    
     public int getIdCuenta() {
 		return idCuenta;
 	}
@@ -23,11 +43,11 @@ public class Cuenta {
 		this.saldo = saldo;
 	}
 
-	public String getFechaCreacion() {
+	public LocalDate getFechaCreacion() {
 		return fechaCreacion;
 	}
 
-	public void setFechaCreacion(String fechaCreacion) {
+	public void setFechaCreacion(LocalDate fechaCreacion) {
 		this.fechaCreacion = fechaCreacion;
 	}
 
@@ -38,25 +58,23 @@ public class Cuenta {
 	public void setEstado(String estado) {
 		this.estado = estado;
 	}
-
-	public Usuario getUsuario() {
-		return usuario;
+	
+	
+	public int getIdUsuario() {
+		return idUsuario;
 	}
 
-	public void setUsuario(Usuario usuario) {
-		this.usuario = usuario;
+
+	public void setIdUsuario(int idUsuario) {
+		this.idUsuario = idUsuario;
 	}
 
-	private Usuario usuario;
 
-    public void ingresarDinero(double cantidad) { }
+	
+	
 
-    public void retirarDinero(double cantidad) { }
+	
 
-    public double consultarSaldo() { 
-    	
-    	return 0.0;
-    }
-
+    
    
 }

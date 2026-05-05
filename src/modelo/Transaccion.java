@@ -1,11 +1,13 @@
 package modelo;
 
+import java.time.LocalDate;
+
 public class Transaccion {
 
     private int idTransaccion;
     private String tipo;
     private double cantidad;
-    private String fecha;
+    private LocalDate fecha;
     private Cuenta cuentaOrigen;
     private Cuenta cuentaDestino;
 
@@ -33,11 +35,11 @@ public class Transaccion {
 		this.cantidad = cantidad;
 	}
 
-	public String getFecha() {
+	public LocalDate getFecha() {
 		return fecha;
 	}
 
-	public void setFecha(String fecha) {
+	public void setFecha(LocalDate fecha) {
 		this.fecha = fecha;
 	}
 

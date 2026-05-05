@@ -92,14 +92,23 @@ public abstract class Usuario {
 	public void setRol(Rol rol) {
 		this.rol = rol;
 	}
+	
+	
 
 	public boolean iniciarSesion(String email, String contraseña) {
 		return false;
 	}
 
-    public void cerrarSesion() { }
+    public void cerrarSesion() {
+    	
+    	
+    }
 
-    public void cambiarContraseña(String nuevaContraseña) { }
+    public void cambiarContraseña(String contraseña, String nuevaContraseña) { 
+    	
+    }
 
-    public void consultarDatos() { }
+    public void consultarDatos() { 
+    	
+    }
 }
