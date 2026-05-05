@@ -1,5 +1,10 @@
 package excepciones;
 
 public class SaldoInsuficienteException extends Exception {
-    public SaldoInsuficienteException(String mensaje) { super(mensaje); }
+    /**
+	 * 
+	 */
+	private static final long serialVersionUID = 1L;
+
+	public SaldoInsuficienteException(String mensaje) { super(mensaje); }
 }

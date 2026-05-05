@@ -4,7 +4,7 @@ Proyecto gestor de cuenta bancaria desarrollado como Practica
 
 ## Descripcion 
 
-Permite realizar diferentes acciones tales como saldo, realizar transferencias y ver el historial de movimientos.
+Permite realizar diferentes acciones tales como ingresar y retirar saldo, realizar transferencias y ver el historial de movimientos.
 
 |   Tecnologia        |Version								|                       
 |----------------|-------------------------------|

@@ -16,7 +16,15 @@ public class UsuarioService {
 		usuarioDao = new UsuarioDao();
 	}
 
-		
+	/**
+	 * Actualiza el contador de intentos fallidos de inicio de sesión y el estado de la cuenta.
+	 * 
+	 * Se utiliza principalmente para bloquear cuentas tras múltiples intentos fallidos 
+	 * o resetear el contador tras un acceso exitoso.
+	 * 
+	 *
+	 * @param usuario Objeto usuario que contiene los nuevos valores de intentos y estado.
+	 */
 	
 	public String inicioSesion(String email, String password) {
         // 1. Buscamos al usuario
